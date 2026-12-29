@@ -105,10 +105,6 @@ Investigating efficient machine unlearning through per-image residual logging, s
 
 I value an open exchange of specific, logical, and constructive feedback. I prefer candid, evidence-based discussions that identify areas for improvement over emotionally driven evaluations.
 
-### 04. Working Style
-
-I value an open exchange of specific, logical, and constructive feedback. (Emotional feedback is not particularly important to me.)
-
 ## Things to Know
 
 | Trait | Potential Challenge |
