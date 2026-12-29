@@ -1,5 +1,5 @@
 <!-- Profile -->
-<a href="mailto:zimoziny@gmail.com#gh-light-mode-only"><picture><img src="./daeun-card-light.gif" width="85%" alt="Daeun Lee (이다은) · Undergraduate Research Intern at AIML@K · zimoziny@gmail.com"></picture></a><a href="mailto:zimoziny@gmail.com#gh-dark-mode-only"><picture><img src="./daeun-card.gif" width="85%" alt="Daeun Lee (이다은) · Undergraduate Research Intern at AIML@K · zimoziny@gmail.com"></picture></a>
+<a href="mailto:zimoziny@gmail.com#gh-light-mode-only"><picture><img src="./assets/light/daeun-card-light.gif" width="85%" alt="Daeun Lee (이다은) · Undergraduate Research Intern at AIML@K · zimoziny@gmail.com"></picture></a><a href="mailto:zimoziny@gmail.com#gh-dark-mode-only"><picture><img src="./assets/dark/daeun-card.gif" width="85%" alt="Daeun Lee (이다은) · Undergraduate Research Intern at AIML@K · zimoziny@gmail.com"></picture></a>
 
 <!-- Tech Stack -->
 <h2 align="left">Tech Stack</h2>
@@ -60,10 +60,10 @@ Investigating efficient machine unlearning through per-image residual logging, s
 ---
 
 <!-- Working with Me -->
-<a href="./working-with-me-light.gif#gh-light-mode-only"><picture><img src="./working-with-me-light.gif" width="85%" alt="Working with Me — Curiosity → Action → Verification → Growth"></picture></a><a href="./working-with-me.gif#gh-dark-mode-only"><picture><img src="./working-with-me.gif" width="85%" alt="Working with Me — Curiosity → Action → Verification → Growth"></picture></a>
+<a href="./assets/light/working-with-me-light.gif#gh-light-mode-only"><picture><img src="./assets/light/working-with-me-light.gif" width="85%" alt="Working with Me — Curiosity → Action → Verification → Growth"></picture></a><a href="./assets/dark/working-with-me.gif#gh-dark-mode-only"><picture><img src="./assets/dark/working-with-me.gif" width="85%" alt="Working with Me — Curiosity → Action → Verification → Growth"></picture></a>
 
 <!-- Keywords -->
-<a href="./keywords-light.gif#gh-light-mode-only"><picture><img src="./keywords-light.gif" width="480" alt="Keywords — Curiosity, Initiative, Achievement Orientation, Critical Thinking, Self-Direction, Creativity"></picture></a><a href="./keywords.gif#gh-dark-mode-only"><picture><img src="./keywords.gif" width="480" alt="Keywords — Curiosity, Initiative, Achievement Orientation, Critical Thinking, Self-Direction, Creativity"></picture></a>
+<a href="./assets/light/keywords-light.gif#gh-light-mode-only"><picture><img src="./assets/light/keywords-light.gif" width="480" alt="Keywords — Curiosity, Initiative, Achievement Orientation, Critical Thinking, Self-Direction, Creativity"></picture></a><a href="./assets/dark/keywords.gif#gh-dark-mode-only"><picture><img src="./assets/dark/keywords.gif" width="480" alt="Keywords — Curiosity, Initiative, Achievement Orientation, Critical Thinking, Self-Direction, Creativity"></picture></a>
 
 ## Optimal Working Conditions
 
@@ -95,7 +95,7 @@ I value an open exchange of specific, logical, and constructive feedback. (Emoti
 | Attention to Detail | My pursuit of quality can occasionally lead me to spend excessive time on minor refinements. |
 
 <!-- Strengths -->
-<a href="./strengths-light.gif#gh-light-mode-only"><picture><img src="./strengths-light.gif" width="85%" alt="My strengths — Writing, Brainstorming, Alternative Perspectives, Adaptability, AI Proficiency"></picture></a><a href="./strengths.gif#gh-dark-mode-only"><picture><img src="./strengths.gif" width="85%" alt="My strengths — Writing, Brainstorming, Alternative Perspectives, Adaptability, AI Proficiency"></picture></a>
+<a href="./assets/light/strengths-light.gif#gh-light-mode-only"><picture><img src="./assets/light/strengths-light.gif" width="85%" alt="My strengths — Writing, Brainstorming, Alternative Perspectives, Adaptability, AI Proficiency"></picture></a><a href="./assets/dark/strengths.gif#gh-dark-mode-only"><picture><img src="./assets/dark/strengths.gif" width="85%" alt="My strengths — Writing, Brainstorming, Alternative Perspectives, Adaptability, AI Proficiency"></picture></a>
 
 ---
 
