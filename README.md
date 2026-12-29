@@ -1,0 +1,106 @@
+<a href="mailto:zimoziny@gmail.com">
+  <img src="./daeun-card.gif" width="85%" alt="Daeun Lee">
+</a>
+
+<!-- Tech Stack -->
+<h2 align="left">Tech Stack</h2>
+
+<div align="left">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" height="22">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" height="22">
+
+<br>
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square" height="22">
+
+<br>
+
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" height="22">
+<img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" height="22">
+
+
+
+</div>
+
+---
+
+## Education
+
+- B.S., Department of Computer Science, Engineering and Converged Technology
+- Duksung Women's University (2028, expected)
+
+## Research Interests
+
+- Machine Unlearning
+- Large Language Models (LLMs)
+- Memory Mechanisms in LLMs
+- Memory and Cognitive Neuroscience
+
+## Research Experience
+
+### Replay-Based Memory Reprocessing Method to Improve Experience Integration and Generalization in LLMs
+
+`ICT Platform Society Conference · 2026`
+
+Investigating replay-based memory mechanisms to enhance long-term memory, experience integration, and generalization capabilities in large language models.
+
+### Approximate Machine Unlearning via Per-Image Residual Logging and Order-Preserving Partial Retraining
+
+Investigating efficient machine unlearning through per-image residual logging, selective parameter update subtraction, and partial retraining to remove the influence of target training data without full retraining.
+
+---
+
+<img src="./working-with-me.gif" width="85%" alt="Working with Me">
+
+<img src="./keywords.gif" width="480" alt="Keywords">
+
+## Optimal Working Conditions
+
+### 01. Purpose
+
+- An environment where the necessity of each task is clear.
+- An environment where effort yields observable results.
+- A culture that values logical reasoning and rational decision-making.
+
+### 02. Environment
+
+- A collaborative environment where motivated colleagues inspire and encourage mutual growth.
+- An environment that allows autonomy in designing solutions and freely expressing ideas.
+- I thrive in environments where I can take ownership of planning and design and freely express my ideas. While I enjoy learning as a team member in unfamiliar domains, I am significantly more effective as a team leader than as a team member in areas where I have established expertise.
+
+### 03. Communication
+
+I value an open exchange of specific, logical, and constructive feedback. I prefer candid, evidence-based discussions that identify areas for improvement over emotionally driven evaluations.
+
+### 04. Working Style
+
+I value an open exchange of specific, logical, and constructive feedback. (Emotional feedback is not particularly important to me.)
+
+## Things to Know
+
+| Trait | Potential Challenge |
+| :--- | :--- |
+| Strong Initiative | My enthusiasm for new opportunities can sometimes lead me to take on too many tasks simultaneously. |
+| Attention to Detail | My pursuit of quality can occasionally lead me to spend excessive time on minor refinements. |
+
+<img src="./strengths.gif" width="85%" alt="My Strengths">
+
+---
+
+<div align="center">
+
+<sub>Curiosity drives discovery. Action turns ideas into reality.</sub>
+
+</div>
