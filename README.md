@@ -1,6 +1,28 @@
 <!-- Profile -->
 <a href="mailto:zimoziny@gmail.com#gh-light-mode-only"><picture><img src="./assets/light/daeun-card-light.gif" width="85%" alt="Daeun Lee (이다은) · Undergraduate Research Intern at AIML@K · zimoziny@gmail.com"></picture></a><a href="mailto:zimoziny@gmail.com#gh-dark-mode-only"><picture><img src="./assets/dark/daeun-card.gif" width="85%" alt="Daeun Lee (이다은) · Undergraduate Research Intern at AIML@K · zimoziny@gmail.com"></picture></a>
 
+<p align="left">
+<a href="https://github.com/zimoziny"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>&nbsp;<a href="mailto:zimoziny@gmail.com"><img src="https://img.shields.io/badge/Email-C0FC31?style=for-the-badge&logo=gmail&logoColor=black"></a>
+</p>
+
+## About Me
+
+I study Computer Science, Engineering and Converged Technology at Duksung Women’s University and am currently an undergraduate researcher at AIML@K, Korea University.
+
+Many students find their way into AI research through mathematics. **For me, it was the other way around.** Studying AI made me appreciate the importance of mathematics. Since then, I have come to admire the ease with which some researchers use mathematics to explore and express their ideas.
+
+In an earlier project, I explored how memory replay, a mechanism studied in cognitive neuroscience, could be applied to large language models (LLMs). Along the way, a seemingly simple question occurred to me.
+
+> *If we can help a model remember something better, could we also make it forget that very same thing?*
+
+That was how I became interested in **machine unlearning**.
+
+The human brain has long been a source of inspiration for advances in AI. But what might we learn by looking in the other direction? I believe that insights from AI can, in turn, deepen our understanding of human cognition and contribute to human well-being.
+
+One of the central challenges in machine unlearning is to selectively remove the influence of specific training data without retraining a model from scratch. *Full retraining is not an option for the human brain.* Selectively modifying some memories while leaving others intact is one area where machine unlearning and cognitive neuroscience can inform each other.
+
+In the long run, I hope my research will contribute to a deeper understanding of how we remember and forget, and ultimately improve our lives.
+
 <!-- Tech Stack -->
 <h2 align="left">Tech Stack</h2>
 
